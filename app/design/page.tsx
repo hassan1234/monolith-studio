@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 const styleItems: StyleItem[] = [
   { src: "/images/style-min-1.jpg", style: "Minimalist", alt: "Minimalist living room" },
   { src: "/images/style-scandi-1.jpg", style: "Scandinavian", alt: "Scandinavian living room" },
-  { src: "/images/style-modern-1.jpg", style: "Modern", alt: "Modern living room" },
+  { src: "/images/style-modern-1.jpg", style: "Modern", alt: "Living room with a carved limestone fireplace, plaster cornice and herringbone parquet, furnished with a curved boucle sofa and olive velvet armchairs" },
   { src: "/images/style-japandi-1.jpg", style: "Japandi", alt: "Japandi living room" },
   { src: "/images/style-min-2.jpg", style: "Minimalist", alt: "Minimalist bedroom" },
   { src: "/images/style-scandi-2.jpg", style: "Scandinavian", alt: "Scandinavian kitchen" },
