@@ -33,7 +33,7 @@ const buildTypes: BuildType[] = [
     name: "Living Spaces",
     blurb: "Reconfigured layouts, built-in millwork, fireplaces and feature walls that change how a room lives.",
     images: [
-      { src: "/images/buildtype-living-1.jpg", alt: "Living room with built-in oak shelving either side of a plaster fireplace with a linear gas fire" },
+      { src: "/images/buildtype-living-1.jpg", alt: "Curved microcement feature wall with a linear gas fire set flush into it, a cantilevered travertine bench running the length of the wall and recessed oak shelves" },
       { src: "/images/buildtype-living-2.jpg", alt: "Built-in media wall with a raised plaster panel, fluted oak bay and a cantilevered oak credenza" },
     ],
   },
