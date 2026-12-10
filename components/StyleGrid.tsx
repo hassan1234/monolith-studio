@@ -1,10 +1,18 @@
 "use client";
 
 import { useState } from "react";
-import PhotoCarousel from "@/components/PhotoCarousel";
+import Image from "next/image";
 
 export type StyleItem = { src: string; style: string; alt: string };
 
+/**
+ * Design styles, shown as a grid rather than a carousel.
+ *
+ * These photos are portrait (3:4). A single portrait slide has to be capped
+ * narrow or it grows taller than the screen, which left most of the row empty
+ * on desktop — 560px of image in 1320px of space. Three across fills the row
+ * and lets a whole style be read at once, which is the point of the page.
+ */
 export default function StyleGrid({
   items,
   styles,
@@ -32,13 +40,18 @@ export default function StyleGrid({
         ))}
       </div>
 
-      {/* key remounts the carousel so a new style starts at photo 1 */}
-      <PhotoCarousel
-        key={active}
-        label={`${active} interiors`}
-        aspect="portrait"
-        images={shown.map((i) => ({ src: i.src, alt: i.alt }))}
-      />
+      <div className="stylegrid__grid" aria-label={`${active} interiors`}>
+        {shown.map((i) => (
+          <figure className="stylegrid__item" key={i.src}>
+            <Image
+              src={i.src}
+              alt={i.alt}
+              fill
+              sizes="(max-width: 700px) 100vw, (max-width: 1040px) 50vw, 33vw"
+            />
+          </figure>
+        ))}
+      </div>
     </div>
   );
 }

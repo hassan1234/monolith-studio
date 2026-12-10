@@ -345,6 +345,14 @@ html { overflow-x: clip; }
 .stylegrid__filter:hover { color: var(--color-text-dim); }
 .stylegrid__filter.is-active { color: var(--color-text); }
 .stylegrid__filter.is-active::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--color-text); }
+
+/* Three portrait photos across fill the row; a single capped slide left ~58%
+   of the content width empty on desktop. */
+.stylegrid__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(12px, 1.6vw, 24px); }
+.stylegrid__item { position: relative; aspect-ratio: 3 / 4; overflow: hidden; margin: 0; background: var(--color-surface, #efece7); }
+.stylegrid__item img { object-fit: cover; }
+@media (max-width: 1040px) { .stylegrid__grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 700px) { .stylegrid__grid { grid-template-columns: 1fr; } }
 @keyframes fadeUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
 
 /* ── The Design Journey — process with visuals ─────────────────────── */
