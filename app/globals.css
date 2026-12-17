@@ -439,8 +439,6 @@ html { overflow-x: clip; }
    rather than the full page width. */
 .svc-prose__item { display: grid; grid-template-columns: 1fr 1.9fr; gap: clamp(20px, 5vw, 72px); align-items: start; padding-top: clamp(26px, 3.4vw, 42px); border-top: 1px solid var(--hairline); }
 .svc-prose__item + .svc-prose__item { margin-top: clamp(26px, 3.4vw, 42px); }
-.svc-prose__head { display: flex; align-items: baseline; gap: 14px; }
-.svc-prose__num { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.12em; color: var(--color-text-faint); }
 .svc-prose__item h2 { margin: 0; }
 .svc-prose__body { max-width: 62ch; }
 .svc-prose__body .svc-body:last-child { margin-bottom: 0; }
