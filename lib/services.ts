@@ -201,19 +201,6 @@ export const services: Service[] = [
           "Damage can be patched and re-sealed in place. That is one practical advantage over tile, where a single cracked piece means matching a batch that may no longer be made.",
         ],
       },
-      {
-        h: "Microcement or tile",
-        p: [
-          "Tile is cheaper by the square metre and simpler to repair one unit at a time. Microcement asks more of the installer and costs more up front, and in return there are no grout lines to clean, no height added to the floor, and a surface that reads as a single piece.",
-          "In a small bathroom the difference is most obvious. Losing the grid of tile and grout removes the thing that was visually chopping the room up, and the space reads larger than it measures.",
-        ],
-      },
-      {
-        h: "Choosing a colour",
-        p: [
-          "Samples are prepared in your own space and in your own light before anything is committed. Tone shifts more than people expect between a north-facing bathroom and a room that gets direct sun, and a colour chosen from a chart in a showroom often is not the colour you wanted at home.",
-        ],
-      },
     ],
     images: ["/images/fin-microcement-1.jpg", "/images/fin-microcement-2.jpg"],
     palette: [

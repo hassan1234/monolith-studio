@@ -59,12 +59,19 @@ export default function ServiceDetail({
         <section className="capabilities" style={{ paddingTop: 0 }}>
           <div className="wrap">
             <div className="svc-prose">
-              {service.sections.map((s) => (
-                <div key={s.h}>
-                  <h2>{s.h}</h2>
-                  {s.p.map((p, i) => (
-                    <p className="svc-body" key={i}>{p}</p>
-                  ))}
+              {service.sections.map((s, n) => (
+                <div className="svc-prose__item" key={s.h}>
+                  <div className="svc-prose__head">
+                    <span className="svc-prose__num" aria-hidden="true">
+                      {String(n + 1).padStart(2, "0")}
+                    </span>
+                    <h2>{s.h}</h2>
+                  </div>
+                  <div className="svc-prose__body">
+                    {s.p.map((p, i) => (
+                      <p className="svc-body" key={i}>{p}</p>
+                    ))}
+                  </div>
                 </div>
               ))}
             </div>
