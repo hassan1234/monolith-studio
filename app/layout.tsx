@@ -3,12 +3,16 @@ import "./globals.css";
 import SiteNav from "@/components/SiteNav";
 import SiteFooter from "@/components/SiteFooter";
 import ChatWidget from "@/components/ChatWidget";
+import BusinessSchema from "@/components/BusinessSchema";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.monolithstudio.co"),
-  title: "Monolith — Design · Build · Surfaces",
+  /* Title and description carry the brand line and the words people search:
+     the location and the services. The previous pair had neither. */
+  title: "Monolith — Design, Build & Surfaces | Washington DC",
   description:
-    "Monolith. One studio across three disciplines — Design, Build and Surfaces. Considered, tactile, made to last.",
+    "Design, build and surfaces studio in Washington DC. Kitchen, bathroom and basement remodels, custom millwork, and hand-applied microcement, limewash and plaster.",
+  alternates: { canonical: "/" },
 };
 
 export default function RootLayout({
@@ -29,6 +33,7 @@ export default function RootLayout({
           href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap"
           rel="stylesheet"
         />
+        <BusinessSchema />
       </head>
       <body>
         <SiteNav />
