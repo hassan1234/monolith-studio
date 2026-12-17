@@ -21,6 +21,15 @@ export type Service = {
   images: [string, string, ...string[]];
   /** Surfaces only: real color options available in this finish. */
   palette?: PaletteColor[];
+  /**
+   * Longer explanatory copy under its own headings, rendered after `body`.
+   *
+   * `body` is the short intro that sits beside the "What's included" list, so
+   * it has to stay brief. Detail that answers what a client actually asks —
+   * what the material is, where it works, how it goes on — belongs here, where
+   * each part gets an h2 a reader can skim and a search engine can read.
+   */
+  sections?: { h: string; p: string[] }[];
   /** Optional numbered process section, rendered only when present. */
   stages?: { n: string; h: string; p: string }[];
   /** Heading for the stages section; falls back to a generic one. */
@@ -163,6 +172,49 @@ export const services: Service[] = [
       "Waterproof and durable, it suits everything from wet rooms to high-traffic floors — and it has its own dedicated studio.",
     ],
     included: ["Floors, walls and wet rooms", "Seamless, jointless surfaces", "A range of warm neutral tones", "Sealed and protected for daily life"],
+    sections: [
+      {
+        h: "What microcement is",
+        p: [
+          "Microcement is a thin cementitious coating, applied by hand in several layers over an existing surface. The total build-up is usually only two to three millimetres, which is what makes it so useful in a renovation: it can go over tile, concrete, screed, plasterboard or plywood without taking up height, so doorways, thresholds and skirting lines stay where they are.",
+          "Because it is troweled rather than laid, there are no joints and no grout. A floor runs into a wall, up into a shower, across a vanity, as one continuous plane. That seamlessness is the point of the material — and it is also why the preparation underneath matters more than the finish on top.",
+        ],
+      },
+      {
+        h: "Where it works",
+        p: [
+          "Floors, walls, wet rooms, showers, vanities, kitchen islands, stair treads and built-in furniture. It is compatible with underfloor heating, and in a shower it is genuinely waterproof once the system beneath it has been correctly tanked.",
+          "Where it does not work is over anything that moves. Microcement is bonded to its substrate, so if that substrate flexes or cracks, the surface will telegraph it. A floor or wall that moves has to be made sound before anything goes over it.",
+        ],
+      },
+      {
+        h: "How it is applied",
+        p: [
+          "Preparation comes first. The existing surface is assessed, cleaned, repaired and primed, and over most substrates a reinforcing mesh is embedded into the first coat to control movement.",
+          "The base coats follow, each troweled thin and left to cure before the next. Then the finish coats are worked to the texture and tone chosen, and the surface is sealed — usually a polyurethane system, specified for how the room is actually used, since a shower and a living room floor do not want the same thing.",
+        ],
+      },
+      {
+        h: "Living with it",
+        p: [
+          "Sealed microcement handles daily use, water and foot traffic. Clean it with a pH-neutral cleaner and avoid anything abrasive or acidic, which attacks the sealer rather than the surface itself.",
+          "Damage can be patched and re-sealed in place. That is one practical advantage over tile, where a single cracked piece means matching a batch that may no longer be made.",
+        ],
+      },
+      {
+        h: "Microcement or tile",
+        p: [
+          "Tile is cheaper by the square metre and simpler to repair one unit at a time. Microcement asks more of the installer and costs more up front, and in return there are no grout lines to clean, no height added to the floor, and a surface that reads as a single piece.",
+          "In a small bathroom the difference is most obvious. Losing the grid of tile and grout removes the thing that was visually chopping the room up, and the space reads larger than it measures.",
+        ],
+      },
+      {
+        h: "Choosing a colour",
+        p: [
+          "Samples are prepared in your own space and in your own light before anything is committed. Tone shifts more than people expect between a north-facing bathroom and a room that gets direct sun, and a colour chosen from a chart in a showroom often is not the colour you wanted at home.",
+        ],
+      },
+    ],
     images: ["/images/fin-microcement-1.jpg", "/images/fin-microcement-2.jpg"],
     palette: [
       { name: "Pearl Grey", hex: "#BFBEBF", image: "/images/palette/microcement-pearl-grey.jpg" },
@@ -181,6 +233,29 @@ export const services: Service[] = [
       "Breathable and natural, it only mellows with age.",
     ],
     included: ["Walls and feature surfaces", "Soft, cloudy matte finish", "Warm neutral and tinted tones", "Breathable, natural mineral paint"],
+    sections: [
+      {
+        h: "What limewash is",
+        p: [
+          "Limewash is slaked lime thinned with water and coloured with mineral pigment. It is brushed on in thin coats, and rather than sitting on the wall as a film the way paint does, it soaks in and sets as part of the surface.",
+          "That is where the look comes from. The brush leaves soft movement, and the lime dries unevenly, so the wall shifts in tone as the light moves across it. Flat paint cannot do this, because flat paint is a uniform plastic layer.",
+        ],
+      },
+      {
+        h: "Where it works",
+        p: [
+          "Plaster, brick, stone and masonry take limewash readily. It is breathable, so it lets a wall release moisture instead of trapping it behind a sealed film — which is why it suits older buildings and solid walls particularly well.",
+          "It is a wall finish rather than a hard-wearing one. For a shower or a splashback, tadelakt or microcement is the right material instead.",
+        ],
+      },
+      {
+        h: "Living with it",
+        p: [
+          "Limewash ages rather than wears. It mellows and softens, and marks tend to settle into the surface rather than sitting on top of it as damage. Many people prefer it after a few years to the day it went on.",
+          "It can be refreshed with another coat straight over the existing finish, with no stripping or sanding first.",
+        ],
+      },
+    ],
     images: ["/images/fin-limewash-1.jpg", "/images/fin-limewash-2.jpg"],
     palette: [
       { name: "Chalk White", hex: "#DDDDDD", image: "/images/palette/limewash-chalk-white.jpg" },
@@ -198,6 +273,29 @@ export const services: Service[] = [
       "Warm and organic, it is beautifully suited to showers, wet rooms and basins where tile would normally go.",
     ],
     included: ["Showers and wet rooms", "Seamless, waterproof surface", "Warm earthy tones", "Subtle hand-polished sheen"],
+    sections: [
+      {
+        h: "What tadelakt is",
+        p: [
+          "Tadelakt is a lime plaster from Morocco, used in hammams for centuries. It is applied by hand, then compressed and polished with a smooth stone while it is still setting, which closes the surface and gives it its low sheen.",
+          "The last step is what makes it waterproof. The polished plaster is treated with olive-oil soap, which reacts with the lime and forms a water-repellent layer within the material itself, rather than a coating sitting on top of it.",
+        ],
+      },
+      {
+        h: "Where it works",
+        p: [
+          "Showers, wet rooms, basins, bath surrounds and steam rooms. There is no grout and no joints, so a shower can run as one continuous surface from floor to ceiling, including the curves.",
+          "It also works beautifully on a basin or a bath that has been formed in place, where a seamless material does something tile cannot.",
+        ],
+      },
+      {
+        h: "Living with it",
+        p: [
+          "Tadelakt wants soap rather than detergent. Washing it with a mild natural soap maintains the same reaction that waterproofed it in the first place, so cleaning it and caring for it are the same action.",
+          "Avoid anything acidic or abrasive. Limescale removers and bathroom sprays attack lime directly.",
+        ],
+      },
+    ],
     images: ["/images/fin-tadelakt-1.jpg", "/images/fin-tadelakt-2.jpg"],
     palette: [
       { name: "Natural Ivory", hex: "#DFDAD1", image: "/images/palette/tadelakt-natural-ivory.jpg" },
@@ -215,6 +313,29 @@ export const services: Service[] = [
       "It brings warmth and depth to walls without a hint of plastic sheen.",
     ],
     included: ["Interior walls and ceilings", "Soft matte mineral texture", "Breathable and humidity-regulating", "Warm, timeless tones"],
+    sections: [
+      {
+        h: "What lime plaster is",
+        p: [
+          "Lime plaster is one of the oldest wall finishes there is: lime, aggregate and water, applied by hand and left to carbonate slowly into a hard mineral surface. It has been used for thousands of years, and the buildings it was used on are still standing.",
+          "Troweled on, it keeps the texture of the hand that applied it — soft undulation across the wall, and a depth that comes from the material rather than from a paint effect.",
+        ],
+      },
+      {
+        h: "Where it works",
+        p: [
+          "Interior walls and ceilings throughout a house. Lime is breathable and buffers humidity, taking up moisture when a room is damp and releasing it when the air dries, which helps in bathrooms and in older solid-walled buildings.",
+          "It is naturally alkaline, which discourages mould from taking hold — a practical reason it suits rooms that get steamy.",
+        ],
+      },
+      {
+        h: "Living with it",
+        p: [
+          "Lime hardens for years after it goes on, so the surface gets tougher with time rather than tired. Knocks and marks tend to read as patina.",
+          "It can be patched and reworked in place, and because the material is the colour rather than a layer on top, repairs disappear in a way patched paint rarely does.",
+        ],
+      },
+    ],
     images: ["/images/fin-lime-1.jpg", "/images/fin-lime-2.jpg"],
     palette: [
       { name: "Marble White", hex: "#D5D3CF", image: "/images/palette/lime-plaster-marble-white.jpg" },
@@ -232,6 +353,29 @@ export const services: Service[] = [
       "Refined and luxurious, it is the most elegant of the mineral finishes.",
     ],
     included: ["Feature walls and refined spaces", "Smooth, polished finish", "Subtle sheen and depth", "Marble-like tonal movement"],
+    sections: [
+      {
+        h: "What vanishing plaster is",
+        p: [
+          "A polished plaster, built up in very thin layers and burnished until the surface closes and takes on a low sheen. It belongs to the same family as Venetian plaster, worked to a smoother and quieter finish.",
+          "The name describes the effect. Light does not bounce off it the way it does off paint — it sinks in and comes back softened, so the wall reads as having depth rather than a surface. Up close you see tonal movement like stone; from across the room the wall simply looks deeper than it is.",
+        ],
+      },
+      {
+        h: "Where it works",
+        p: [
+          "Feature walls, entrance halls, living rooms, dining rooms and bedrooms — anywhere a wall is meant to be noticed. It rewards good light, especially raking light from a window or a wash from a concealed strip.",
+          "It is a decorative interior finish rather than a working surface. For wet rooms and floors, tadelakt and microcement are built for the job.",
+        ],
+      },
+      {
+        h: "Living with it",
+        p: [
+          "The burnished surface is dense and easy to wipe with a soft damp cloth. It can be waxed for extra protection, which deepens the tone slightly and lifts the sheen.",
+          "Because the colour runs through the material rather than sitting on it, scuffs do not expose a different colour underneath the way damaged paint does.",
+        ],
+      },
+    ],
     images: ["/images/fin-vanishing-1.jpg", "/images/fin-vanishing-2.jpg"],
     palette: [
       { name: "Chalk", hex: "#EAEAEA", image: "/images/palette/vanishing-plaster-chalk.jpg" },

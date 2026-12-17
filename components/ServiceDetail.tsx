@@ -55,6 +55,23 @@ export default function ServiceDetail({
         </div>
       </section>
 
+      {service.sections && service.sections.length > 0 && (
+        <section className="capabilities" style={{ paddingTop: 0 }}>
+          <div className="wrap">
+            <div className="svc-prose">
+              {service.sections.map((s) => (
+                <div key={s.h}>
+                  <h2>{s.h}</h2>
+                  {s.p.map((p, i) => (
+                    <p className="svc-body" key={i}>{p}</p>
+                  ))}
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
       {service.stages && service.stages.length > 0 && (
         <section className="capabilities" style={{ paddingTop: 0 }}>
           <div className="wrap">

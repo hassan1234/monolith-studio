@@ -431,6 +431,12 @@ html { overflow-x: clip; }
 .svc-included li { position: relative; padding: 14px 0 14px 22px; border-top: 1px solid var(--hairline); color: var(--color-text-dim); font-size: clamp(15px, 1.5vw, 17px); }
 .svc-included li:last-child { border-bottom: 1px solid var(--hairline); }
 .svc-included li::before { content: '—'; position: absolute; left: 0; color: var(--color-text-faint); }
+
+/* Longer explanatory copy. Held to a readable measure rather than running the
+   full page width, which is unreadable at desktop sizes. */
+.svc-prose { max-width: 68ch; }
+.svc-prose > div + div { margin-top: clamp(32px, 4vw, 52px); }
+.svc-prose h2 { margin-bottom: 18px; }
 .svc-more { display: grid; grid-template-columns: repeat(2, 1fr); gap: clamp(12px, 1.4vw, 18px); }
 @media (max-width: 640px) { .svc-more { grid-template-columns: 1fr; } }
 .svc-more__item { position: relative; overflow: hidden; isolation: isolate; background: transparent; border: 1px solid var(--hairline); padding: clamp(26px, 3.2vw, 40px); display: flex; align-items: center; justify-content: space-between; gap: 16px; font-family: var(--font-display); font-weight: 300; letter-spacing: 0.04em; font-size: clamp(20px, 2.1vw, 27px); color: var(--color-text); transition: color 0.4s ease, border-color 0.4s ease; }
