@@ -129,11 +129,11 @@ export default function BuildPage() {
           aria-hidden="true"
           style={{ "--hero-focus-mobile": "72% center" } as React.CSSProperties}
         >
-          <Image src="/images/build-hero.jpg" alt="" fill priority sizes="100vw" />
+          <Image src="/images/build-hero-stone.jpg" alt="" fill priority sizes="100vw" />
         </div>
         <span className="page-hero__scrim" aria-hidden="true" />
         <div className="page-hero__inner">
-          <span className="eyebrow">Interior Remodels &amp; Builds</span>
+          <span className="eyebrow" style={{ color: "#F1E9DC" }}>Interior Remodels &amp; Builds</span>
           <h1>Build</h1>
           <p className="page-hero__lead">
             We remodel the inside of homes — from a single bathroom to a whole
