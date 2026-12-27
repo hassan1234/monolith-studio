@@ -13,7 +13,7 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: { params: { project: string } }): Metadata {
   const p = getProject(params.project);
   if (!p) return {};
-  return { title: `${p.title} — Monolith Work`, description: p.summary };
+  return { title: `${p.title} — Monolith Spaces`, description: p.summary };
 }
 
 export default function ProjectPage({ params }: { params: { project: string } }) {
@@ -24,9 +24,9 @@ export default function ProjectPage({ params }: { params: { project: string } })
     <main>
       <header className="page-head">
         <div className="wrap">
-          <Link href="/work" className="svc-back">← Work</Link>
+          <Link href="/work" className="svc-back">← Spaces</Link>
           <span className="eyebrow" style={{ display: "block", marginTop: 18 }}>
-            {p.category} · {p.year}
+            {p.category}
           </span>
           <h1 style={{ fontSize: "var(--text-display)", letterSpacing: "0.01em", textTransform: "none" }}>
             {p.title}
@@ -50,7 +50,7 @@ export default function ProjectPage({ params }: { params: { project: string } })
               ))}
             </div>
             <div>
-              <span className="eyebrow" style={{ display: "block", marginBottom: 18 }}>Scope</span>
+              <span className="eyebrow" style={{ display: "block", marginBottom: 18 }}>What it can include</span>
               <ul className="svc-included">
                 {p.scope.map((item) => (<li key={item}>{item}</li>))}
               </ul>

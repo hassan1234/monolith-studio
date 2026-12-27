@@ -24,21 +24,18 @@ const styleItems: StyleItem[] = [
 
 const journey = [
   {
-    n: "01",
     h: "Space Planning & Layout",
     img: "/images/journey-plan.jpg",
     alt: "Architectural floor plan and layout",
     p: "We map out your spatial flow, structural possibilities, and functional layouts. Every square foot is optimized for the way you live.",
   },
   {
-    n: "02",
     h: "Curation & Mood Boards",
     img: "/images/journey-moodboard.jpg",
     alt: "Flat lay of fabric, paint and surface samples",
     p: "We bring your aesthetic to life. Using digital mood boards and physical material trays, we seamlessly pair interior styling with the perfect architectural finishes.",
   },
   {
-    n: "03",
     h: "3D Renderings & Specifications",
     img: "/images/journey-render.jpg",
     alt: "Photorealistic 3D interior rendering",
@@ -87,12 +84,11 @@ export default function DesignPage() {
           </div>
           <div className="journey">
             {journey.map((s) => (
-              <div className="journey__step" key={s.n}>
+              <div className="journey__step" key={s.h}>
                 <div className="journey__media">
                   <Image src={s.img} alt={s.alt} width={1200} height={900} />
                 </div>
                 <div>
-                  <span className="journey__num">{s.n} /</span>
                   <h3>{s.h}</h3>
                   <p>{s.p}</p>
                 </div>
@@ -132,8 +128,8 @@ export default function DesignPage() {
             </p>
           </div>
           <div>
-            <Link className="btn" href="/contact">
-              Get in touch ↗
+            <Link className="btn" href="/contact/start-a-project">
+              Start a project ↗
             </Link>
           </div>
         </div>

@@ -19,6 +19,12 @@ export default function SiteFooter() {
       <div className="wrap">
         <div className="footer__top">
           <div>
+            <p className="footer__lead">Design, build and surfaces by one team.</p>
+            <Link className="btn footer__btn" href="/contact/start-a-project">
+              Start a project ↗
+            </Link>
+          </div>
+          <div>
             <p className="footer__col-label">Explore</p>
             <nav className="footer__nav" aria-label="Footer">
               <Link href="/">Home</Link>
@@ -28,6 +34,14 @@ export default function SiteFooter() {
               <Link href="/faq">FAQ</Link>
               <Link href="/contact">Contact</Link>
             </nav>
+          </div>
+          <div>
+            <p className="footer__col-label">Contact</p>
+            <div className="footer__contact">
+              <a href={`tel:${BUSINESS.phoneHref}`}>{BUSINESS.phone}</a>
+              <a href={`mailto:${BUSINESS.email}`}>{BUSINESS.email}</a>
+              <p>Serving Washington, DC</p>
+            </div>
           </div>
         </div>
         {/*
@@ -42,10 +56,6 @@ export default function SiteFooter() {
           <span>{ENTITY_LINE}</span>
           <span aria-hidden="true"> · </span>
           <span>{ADDRESS_ONE_LINE}</span>
-          <span aria-hidden="true"> · </span>
-          <a href={`tel:${BUSINESS.phoneHref}`}>{BUSINESS.phone}</a>
-          <span aria-hidden="true"> · </span>
-          <a href={`mailto:${BUSINESS.email}`}>{BUSINESS.email}</a>
         </p>
 
         {credentials.length > 0 && (

@@ -10,22 +10,18 @@ export const metadata: Metadata = {
 
 const reasons = [
   {
-    n: "01",
     h: "No hand-offs",
     p: "The people who design your home are the same people who build and finish it — so intent carries all the way through.",
   },
   {
-    n: "02",
     h: "One point of contact",
     p: "One team and one conversation, from the first idea to the final walkthrough. You always know who to call.",
   },
   {
-    n: "03",
     h: "Priced with no surprises",
     p: "A clear, itemized proposal before any work begins, and a realistic schedule you can actually plan around.",
   },
   {
-    n: "04",
     h: "Built to the drawing",
     p: "What we render is what you get — the finished space matches the design, right down to the last detail.",
   },
@@ -72,8 +68,7 @@ export default function StudioPage() {
           </div>
           <div className="why">
             {reasons.map((r) => (
-              <div className="why__item" key={r.n}>
-                <span className="why__num">{r.n}</span>
+              <div className="why__item" key={r.h}>
                 <h3>{r.h}</h3>
                 <p>{r.p}</p>
               </div>

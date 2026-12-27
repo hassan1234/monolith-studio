@@ -45,28 +45,24 @@ const finishes: BuildType[] = [
 
 const journey = [
   {
-    n: "01",
     h: "Sample & Select",
     img: "/images/surface-journey-sample-v2.jpg",
     alt: "Mineral finish samples",
     p: "We prepare finish samples in your space and light, so you can choose the exact material, tone and sheen with confidence.",
   },
   {
-    n: "02",
     h: "Prepare",
     img: "/images/surface-journey-prepare.jpg",
     alt: "A wall being prepared for a mineral finish",
     p: "Substrates are assessed, repaired and primed — the groundwork a flawless mineral finish depends on.",
   },
   {
-    n: "03",
     h: "Apply by Hand",
     img: "/images/surface-journey-apply.jpg",
     alt: "Mineral plaster being hand-troweled onto a wall",
     p: "Built up by hand in thin layers, worked and burnished to the exact texture and depth agreed.",
   },
   {
-    n: "04",
     h: "Seal & Protect",
     img: "/images/surface-journey-seal.jpg",
     alt: "A finished, sealed mineral surface",
@@ -112,12 +108,11 @@ export default function SurfacesPage() {
           </div>
           <div className="journey">
             {journey.map((s) => (
-              <div className="journey__step" key={s.n}>
+              <div className="journey__step" key={s.h}>
                 <div className="journey__media">
                   <Image src={s.img} alt={s.alt} width={1200} height={900} />
                 </div>
                 <div>
-                  <span className="journey__num">{s.n} /</span>
                   <h3>{s.h}</h3>
                   <p>{s.p}</p>
                 </div>
@@ -145,20 +140,23 @@ export default function SurfacesPage() {
         </div>
       </section>
 
-      {/* Microcement studio callout */}
+      {/* CTA, with a secondary link to the microcement studio */}
       <section className="wrap">
         <div className="callout">
           <div>
-            <span className="eyebrow">Monolith Microcement</span>
-            <h2>Explore our dedicated microcement studio.</h2>
+            <span className="eyebrow">Start your project</span>
+            <h2>Let&rsquo;s find the right finish for your space.</h2>
             <p>
-              Our seamless microcement work has its own home — full ranges,
-              colors, applications and project galleries.
+              Tell us about the room and the feel you want. For microcement on
+              its own, you can also visit our dedicated studio.
             </p>
           </div>
-          <div>
+          <div className="callout__actions">
+            <Link className="btn" href="/contact/start-a-project">
+              Start a project ↗
+            </Link>
             <a
-              className="btn"
+              className="callout__link"
               href="https://monolithmicrocement.com"
               target="_blank"
               rel="noopener noreferrer"

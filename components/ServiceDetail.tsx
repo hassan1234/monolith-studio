@@ -86,7 +86,6 @@ export default function ServiceDetail({
             <div className="why">
               {service.stages.map((s) => (
                 <div className="why__item" key={s.n}>
-                  <span className="why__num">{s.n}</span>
                   <h3>{s.h}</h3>
                   <p>{s.p}</p>
                 </div>
@@ -161,7 +160,7 @@ export default function ServiceDetail({
             <p>Tell us what you have in mind and we will take it from there.</p>
           </div>
           <div>
-            <Link className="btn" href="/contact">Get in touch ↗</Link>
+            <Link className="btn" href="/contact/start-a-project">Start a project ↗</Link>
           </div>
         </div>
       </section>

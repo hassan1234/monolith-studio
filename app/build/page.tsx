@@ -15,9 +15,10 @@ const buildTypes: BuildType[] = [
     name: "Kitchen Remodels",
     blurb: "New layouts, cabinetry, countertops, appliances and utilities — the whole kitchen rebuilt around how you cook.",
     images: [
-      { src: "/images/buildtype-kitchen-1.jpg", alt: "White kitchen remodel with a marble-topped island, brass hardware and a farmhouse sink beneath the window" },
+      { src: "/images/buildtype-kitchen-walnut.jpg", alt: "Dark walnut kitchen with a taupe stone waterfall island, matching stone backsplash, bronze pendants and linen counter stools" },
       { src: "/images/buildtype-kitchen-2.jpg", alt: "Light oak and cream kitchen remodel with a marble waterfall island, induction hob and counter stools under a skylight" },
       { src: "/images/buildtype-kitchen-3.jpg", alt: "Walnut kitchen island with a built-in upholstered dining booth and a round walnut table" },
+      { src: "/images/buildtype-kitchen-1.jpg", alt: "White kitchen remodel with a marble-topped island, brass hardware and a farmhouse sink beneath the window" },
     ],
   },
   {
@@ -91,28 +92,24 @@ const onSite = [
 
 const journey = [
   {
-    n: "01",
     h: "Survey",
     img: "/images/build-journey-survey.jpg",
     alt: "Kitchen floor plan and layout survey",
     p: "We assess the space, the structure and what is realistic — then scope the work honestly, so there are no surprises later.",
   },
   {
-    n: "02",
     h: "Demolition",
     img: "/images/build-journey-stripout.jpg",
     alt: "The old kitchen being stripped out",
     p: "Careful removal of the old, with the site kept clean, protected and controlled throughout — ready for a fresh start.",
   },
   {
-    n: "03",
     h: "Build",
     img: "/images/build-journey-build.jpg",
     alt: "New cabinetry and structure going in",
     p: "Structure, plumbing and electrical, millwork and tiling built to spec by trades who care about tolerances and get the details right.",
   },
   {
-    n: "04",
     h: "Finish",
     img: "/images/build-journey-finish.jpg",
     alt: "The finished, move-in-ready kitchen",
@@ -180,12 +177,11 @@ export default function BuildPage() {
           </div>
           <div className="journey">
             {journey.map((s) => (
-              <div className="journey__step" key={s.n}>
+              <div className="journey__step" key={s.h}>
                 <div className="journey__media">
                   <Image src={s.img} alt={s.alt} width={1200} height={900} />
                 </div>
                 <div>
-                  <span className="journey__num">{s.n} /</span>
                   <h3>{s.h}</h3>
                   <p>{s.p}</p>
                 </div>
@@ -243,8 +239,8 @@ export default function BuildPage() {
             </p>
           </div>
           <div>
-            <Link className="btn" href="/contact">
-              Get in touch ↗
+            <Link className="btn" href="/contact/start-a-project">
+              Start a project ↗
             </Link>
           </div>
         </div>

@@ -72,8 +72,8 @@ export default function FaqPage() {
             </p>
           </div>
           <div>
-            <Link className="btn" href="/contact">
-              Get in touch ↗
+            <Link className="btn" href="/contact/start-a-project">
+              Start a project ↗
             </Link>
           </div>
         </div>
