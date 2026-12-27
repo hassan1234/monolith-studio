@@ -7,22 +7,16 @@ import { servicesByDiscipline } from "@/lib/services";
 export const metadata: Metadata = {
   title: "Design — Monolith",
   description:
-    "Interior design at Monolith — explore our styles (minimalist, Scandinavian, modern, Japandi) and see our design journey from space planning to 3D renderings.",
+    "Interior design at Monolith — explore our styles (modern classic and organic modern) and see our design journey from space planning to 3D renderings.",
 };
 
 const styleItems: StyleItem[] = [
-  { src: "/images/style-min-1.jpg", style: "Minimalist", alt: "Minimalist living room" },
-  { src: "/images/style-scandi-1.jpg", style: "Scandinavian", alt: "Scandinavian living room" },
-  { src: "/images/style-modern-1.jpg", style: "Modern", alt: "Living room with a carved limestone fireplace, plaster cornice and herringbone parquet, furnished with a curved boucle sofa and olive velvet armchairs" },
-  { src: "/images/style-japandi-1.jpg", style: "Japandi", alt: "Japandi living room" },
-  { src: "/images/style-min-2.jpg", style: "Minimalist", alt: "Minimalist bedroom" },
-  { src: "/images/style-scandi-2.jpg", style: "Scandinavian", alt: "Scandinavian kitchen" },
-  { src: "/images/style-modern-2.jpg", style: "Modern", alt: "Modern kitchen" },
-  { src: "/images/style-japandi-2.jpg", style: "Japandi", alt: "Japandi bedroom" },
-  { src: "/images/style-min-3.jpg", style: "Minimalist", alt: "Minimalist dining nook" },
-  { src: "/images/style-scandi-3.jpg", style: "Scandinavian", alt: "Scandinavian bedroom" },
-  { src: "/images/style-modern-3.jpg", style: "Modern", alt: "Modern dining room" },
-  { src: "/images/style-japandi-3.jpg", style: "Japandi", alt: "Japandi dining space" },
+  { src: "/images/style-classic-living-olive.jpg", style: "Modern Classic", alt: "Modern classic living room with panelled walls, a curved ivory boucle sofa, olive velvet lounge chairs and a honed black marble coffee table" },
+  { src: "/images/style-classic-living-navy.jpg", style: "Modern Classic", alt: "Modern classic living room with an ornate plaster cornice, a curved navy velvet sofa, boucle chairs and a round travertine coffee table" },
+  { src: "/images/style-classic-dining.jpg", style: "Modern Classic", alt: "Modern classic dining room with an oval burgundy marble table, burgundy velvet chairs, an alabaster chandelier and a carved marble fireplace" },
+  { src: "/images/style-organic-entry.jpg", style: "Organic Modern", alt: "Organic modern entryway with a blackened oak console on pebble-shaped legs, a freeform wood mirror, grasscloth walls and petal-pattern marble tile" },
+  { src: "/images/style-organic-living.jpg", style: "Organic Modern", alt: "Organic modern living room with a sculpted plaster fireplace, a curved cream sofa and a blackened oak coffee table" },
+  { src: "/images/style-organic-bedroom.jpg", style: "Organic Modern", alt: "Organic modern bedroom with a curved boucle headboard, linen bedding, grasscloth walls and a plaster relief artwork" },
 ];
 
 const journey = [
@@ -76,7 +70,7 @@ export default function DesignPage() {
           </div>
           <StyleGrid
             items={styleItems}
-            styles={["Minimalist", "Scandinavian", "Modern", "Japandi"]}
+            styles={["Modern Classic", "Organic Modern"]}
           />
         </div>
       </section>
