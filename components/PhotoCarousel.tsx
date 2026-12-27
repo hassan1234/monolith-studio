@@ -3,7 +3,8 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import Image from "next/image";
 
-export type CarouselImage = { src: string; alt: string };
+/** `whole` shows a photo uncropped and centred when its shape differs from the slide. */
+export type CarouselImage = { src: string; alt: string; whole?: boolean };
 
 /**
  * Swipeable photo gallery shared by Build and Design so both behave
@@ -78,7 +79,7 @@ export default function PhotoCarousel({
         >
           {images.map((img, i) => (
             <div
-              className="pcar__item"
+              className={`pcar__item${img.whole ? " pcar__item--whole" : ""}`}
               key={img.src}
               role="group"
               aria-roledescription="slide"

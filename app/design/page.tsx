@@ -11,12 +11,12 @@ export const metadata: Metadata = {
 };
 
 const styleItems: StyleItem[] = [
-  { src: "/images/style-classic-living-olive.jpg", style: "Modern Classic", alt: "Modern classic living room with panelled walls, a curved ivory boucle sofa, olive velvet lounge chairs and a honed black marble coffee table" },
-  { src: "/images/style-classic-living-navy.jpg", style: "Modern Classic", alt: "Modern classic living room with an ornate plaster cornice, a curved navy velvet sofa, boucle chairs and a round travertine coffee table" },
-  { src: "/images/style-classic-dining.jpg", style: "Modern Classic", alt: "Modern classic dining room with an oval burgundy marble table, burgundy velvet chairs, an alabaster chandelier and a carved marble fireplace" },
-  { src: "/images/style-organic-entry.jpg", style: "Organic Modern", alt: "Organic modern entryway with a blackened oak console on pebble-shaped legs, a freeform wood mirror, grasscloth walls and petal-pattern marble tile" },
-  { src: "/images/style-organic-living.jpg", style: "Organic Modern", alt: "Organic modern living room with a sculpted plaster fireplace, a curved cream sofa and a blackened oak coffee table" },
-  { src: "/images/style-organic-bedroom.jpg", style: "Organic Modern", alt: "Organic modern bedroom with a curved boucle headboard, linen bedding, grasscloth walls and a plaster relief artwork" },
+  { src: "/images/style-classic-living-olive-wide.jpg", style: "Modern Classic", alt: "Modern classic living room with panelled walls, a curved ivory boucle sofa, olive velvet lounge chairs and a honed black marble coffee table" },
+  { src: "/images/style-classic-living-navy-wide.jpg", style: "Modern Classic", alt: "Modern classic living room with an ornate plaster cornice, a curved navy velvet sofa, boucle chairs and a round travertine coffee table" },
+  { src: "/images/style-classic-dining-wide.jpg", style: "Modern Classic", alt: "Modern classic dining room with an oval burgundy marble table, burgundy velvet chairs, an alabaster chandelier and a carved marble fireplace" },
+  { src: "/images/style-organic-living-wide.jpg", style: "Organic Modern", alt: "Organic modern living room with a sculpted plaster fireplace, a curved cream sofa and a blackened oak coffee table" },
+  { src: "/images/style-organic-entry.jpg", style: "Organic Modern", alt: "Organic modern entryway with a blackened oak console on pebble-shaped legs, a freeform wood mirror, grasscloth walls and petal-pattern marble tile", whole: true },
+  { src: "/images/style-organic-bedroom-wide.jpg", style: "Organic Modern", alt: "Organic modern bedroom with a curved boucle headboard, linen bedding, grasscloth walls and a plaster relief artwork" },
 ];
 
 const journey = [

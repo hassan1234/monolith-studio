@@ -1,17 +1,15 @@
 "use client";
 
 import { useState } from "react";
-import Image from "next/image";
+import PhotoCarousel from "@/components/PhotoCarousel";
 
-export type StyleItem = { src: string; style: string; alt: string };
+export type StyleItem = { src: string; style: string; alt: string; whole?: boolean };
 
 /**
- * Design styles, shown as a grid rather than a carousel.
+ * Design styles: filter tabs over the same photo slider Build uses.
  *
- * These photos are portrait (3:4). A single portrait slide has to be capped
- * narrow or it grows taller than the screen, which left most of the row empty
- * on desktop — 560px of image in 1320px of space. Three across fills the row
- * and lets a whole style be read at once, which is the point of the page.
+ * Photos should be landscape 4:3 to match the slide shape. Mark a portrait
+ * one `whole` to show it uncropped, centred on the page background.
  */
 export default function StyleGrid({
   items,
@@ -40,18 +38,7 @@ export default function StyleGrid({
         ))}
       </div>
 
-      <div className="stylegrid__grid" aria-label={`${active} interiors`}>
-        {shown.map((i) => (
-          <figure className="stylegrid__item" key={i.src}>
-            <Image
-              src={i.src}
-              alt={i.alt}
-              fill
-              sizes="(max-width: 700px) 100vw, (max-width: 1040px) 50vw, 33vw"
-            />
-          </figure>
-        ))}
-      </div>
+      <PhotoCarousel key={active} label={`${active} interiors`} images={shown} />
     </div>
   );
 }

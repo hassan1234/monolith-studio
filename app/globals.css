@@ -346,13 +346,6 @@ html { overflow-x: clip; }
 .stylegrid__filter.is-active { color: var(--color-text); }
 .stylegrid__filter.is-active::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--color-text); }
 
-/* Three portrait photos across fill the row; a single capped slide left ~58%
-   of the content width empty on desktop. */
-.stylegrid__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(12px, 1.6vw, 24px); }
-.stylegrid__item { position: relative; aspect-ratio: 3 / 4; overflow: hidden; margin: 0; background: var(--color-surface, #efece7); }
-.stylegrid__item img { object-fit: cover; }
-@media (max-width: 1040px) { .stylegrid__grid { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 700px) { .stylegrid__grid { grid-template-columns: 1fr; } }
 @keyframes fadeUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
 
 /* ── The Design Journey — process with visuals ─────────────────────── */
@@ -384,6 +377,10 @@ html { overflow-x: clip; }
 .pcar__track:focus-visible { outline: 2px solid var(--color-text); outline-offset: 3px; }
 .pcar__item { position: relative; overflow: hidden; background: var(--color-surface); scroll-snap-align: start; }
 .pcar__item img { object-fit: cover; }
+.pcar__item--whole { background: transparent; }
+.pcar__item--whole img { object-fit: contain; }
+/* Sub-pixel slide widths let neighbours show as a hairline beside a `whole` photo. */
+.pcar__item:has(+ .pcar__item--whole), .pcar__item--whole + .pcar__item { clip-path: inset(0 2px); }
 /* Slide shapes match the source photos (landscape 4:3, portrait 3:4) so
    object-fit: cover has nothing to crop. A wider slide here silently cut
    the top and bottom off every landscape photo. */
