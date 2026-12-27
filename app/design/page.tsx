@@ -7,16 +7,19 @@ import { servicesByDiscipline } from "@/lib/services";
 export const metadata: Metadata = {
   title: "Design — Monolith",
   description:
-    "Interior design at Monolith — explore our styles (modern classic and organic modern) and see our design journey from space planning to 3D renderings.",
+    "Interior design at Monolith — explore our styles (modern classic, organic modern and warm contemporary) and see our design journey from space planning to 3D renderings.",
 };
 
 const styleItems: StyleItem[] = [
   { src: "/images/style-classic-living-olive-wide.jpg", style: "Modern Classic", alt: "Modern classic living room with panelled walls, a curved ivory boucle sofa, olive velvet lounge chairs and a honed black marble coffee table" },
   { src: "/images/style-classic-living-navy-wide.jpg", style: "Modern Classic", alt: "Modern classic living room with an ornate plaster cornice, a curved navy velvet sofa, boucle chairs and a round travertine coffee table" },
   { src: "/images/style-classic-dining-wide.jpg", style: "Modern Classic", alt: "Modern classic dining room with an oval burgundy marble table, burgundy velvet chairs, an alabaster chandelier and a carved marble fireplace" },
+  { src: "/images/style-classic-bedroom-wide.jpg", style: "Modern Classic", alt: "Modern classic bedroom with a landscape mural in a lit arched recess, a dusty rose velvet bed, brass ring pendants and panelled walls" },
   { src: "/images/style-organic-living-wide.jpg", style: "Organic Modern", alt: "Organic modern living room with a sculpted plaster fireplace, a curved cream sofa and a blackened oak coffee table" },
   { src: "/images/style-organic-entry.jpg", style: "Organic Modern", alt: "Organic modern entryway with a blackened oak console on pebble-shaped legs, a freeform wood mirror, grasscloth walls and petal-pattern marble tile", whole: true },
   { src: "/images/style-organic-bedroom-wide.jpg", style: "Organic Modern", alt: "Organic modern bedroom with a curved boucle headboard, linen bedding, grasscloth walls and a plaster relief artwork" },
+  { src: "/images/style-contemporary-living-burgundy-wide.jpg", style: "Warm Contemporary", alt: "Warm contemporary living room with a burgundy plaster wall, a curved cream sofa, a round walnut coffee table and a sculptural linen pendant" },
+  { src: "/images/style-contemporary-living-art-wide.jpg", style: "Warm Contemporary", alt: "Warm contemporary living room with three black and cream abstract paintings, a linen sectional, a round black oak coffee table and built-in plaster shelves" },
 ];
 
 const journey = [
@@ -70,7 +73,7 @@ export default function DesignPage() {
           </div>
           <StyleGrid
             items={styleItems}
-            styles={["Modern Classic", "Organic Modern"]}
+            styles={["Modern Classic", "Organic Modern", "Warm Contemporary"]}
           />
         </div>
       </section>
