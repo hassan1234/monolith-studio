@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 };
 
 const styleItems: StyleItem[] = [
-  { src: "/images/style-classic-living-olive-wide.jpg", style: "Modern Classic", alt: "Modern classic living room with panelled walls, a curved ivory boucle sofa, olive velvet lounge chairs and a honed black marble coffee table" },
+  { src: "/images/style-classic-living-olive-tree-wide.jpg", style: "Modern Classic", alt: "Modern classic living room with panelled walls, a tall olive tree in a stone pot, a curved ivory boucle sofa, olive velvet lounge chairs and a honed black marble coffee table" },
   { src: "/images/style-classic-living-navy-wide.jpg", style: "Modern Classic", alt: "Modern classic living room with an ornate plaster cornice, a curved navy velvet sofa, boucle chairs and a round travertine coffee table" },
   { src: "/images/style-classic-dining-wide.jpg", style: "Modern Classic", alt: "Modern classic dining room with an oval burgundy marble table, burgundy velvet chairs, an alabaster chandelier and a carved marble fireplace" },
   { src: "/images/style-classic-bedroom-wide.jpg", style: "Modern Classic", alt: "Modern classic bedroom with a landscape mural in a lit arched recess, a dusty rose velvet bed, brass ring pendants and panelled walls" },
