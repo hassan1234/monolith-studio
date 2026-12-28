@@ -1,14 +1,11 @@
+import { pageMeta } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import BuildTypes, { type BuildType } from "@/components/BuildTypes";
 import { servicesByDiscipline } from "@/lib/services";
 
-export const metadata: Metadata = {
-  title: "Build — Monolith",
-  description:
-    "Interior remodels and full home renovations at Monolith — kitchens, bathrooms, living spaces and basements, taken from survey to finish.",
-};
+export const metadata: Metadata = pageMeta("/build");
 
 const buildTypes: BuildType[] = [
   {
@@ -123,10 +120,9 @@ export default function BuildPage() {
       <header className="page-hero">
         <div
           className="page-hero__img"
-          aria-hidden="true"
           style={{ "--hero-focus-mobile": "72% center" } as React.CSSProperties}
         >
-          <Image src="/images/build-hero-walnut.jpg" alt="" fill priority sizes="100vw" />
+          <Image src="/images/build-hero-walnut.jpg" alt="Bathroom remodel with a dark walnut double vanity, stone counter, backlit mirror and glass shower" fill priority sizes="100vw" />
         </div>
         <span className="page-hero__scrim" aria-hidden="true" />
         <div className="page-hero__inner">

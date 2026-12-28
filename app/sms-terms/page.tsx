@@ -1,12 +1,9 @@
+import { pageMeta } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BUSINESS, ADDRESS_ONE_LINE, ENTITY_LINE } from "@/lib/business";
 
-export const metadata: Metadata = {
-  title: "Text Messaging Terms — Monolith",
-  description:
-    "How Monolith uses text messaging: what we send, how to opt in and out, message frequency and costs.",
-};
+export const metadata: Metadata = pageMeta("/sms-terms");
 
 /**
  * Required for A2P 10DLC registration. Mobile carriers review this page

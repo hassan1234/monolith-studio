@@ -1,7 +1,8 @@
+import { SITE_URL, DC_GEO } from "@/lib/seo";
 import { BUSINESS } from "@/lib/business";
 import { services } from "@/lib/services";
 
-const BASE = "https://www.monolithstudio.co";
+const BASE = SITE_URL;
 
 /**
  * LocalBusiness structured data, modelled as a service-area business.
@@ -25,14 +26,20 @@ export default function BusinessSchema() {
     name: BUSINESS.brand,
     legalName: BUSINESS.legalName,
     url: BASE,
+    logo: `${BASE}/monolith-logo-512.png`,
+    image: ["home", "design", "build", "surfaces"].map((n) => `${BASE}/images/og/${n}.jpg`),
     email: BUSINESS.email,
     telephone: BUSINESS.phoneHref,
     description:
       "Design, build and surfaces studio serving Washington DC, Virginia and Maryland. Kitchen, bathroom and basement remodels, custom millwork, and hand-applied microcement, limewash and plaster.",
     areaServed: [
-      { "@type": "AdministrativeArea", name: "Washington, DC" },
-      { "@type": "AdministrativeArea", name: "Virginia" },
-      { "@type": "AdministrativeArea", name: "Maryland" },
+      {
+        "@type": "City",
+        name: "Washington, DC",
+        geo: { "@type": "GeoCoordinates", latitude: DC_GEO.lat, longitude: DC_GEO.lng },
+      },
+      { "@type": "State", name: "Virginia" },
+      { "@type": "State", name: "Maryland" },
     ],
     knowsAbout: [
       "Interior design",
@@ -53,6 +60,7 @@ export default function BusinessSchema() {
         itemOffered: {
           "@type": "Service",
           name: s.title,
+          description: s.lead,
           url: `${BASE}${s.parentHref}/${s.slug}`,
         },
       })),

@@ -1,13 +1,11 @@
+import { pageMeta } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import GhlForm from "@/components/GhlForm";
 import { STUDIO_FORM_ID, STUDIO_FORM_TITLE } from "@/lib/ghl";
 import { BUSINESS } from "@/lib/business";
 
-export const metadata: Metadata = {
-  title: "Contact — Monolith",
-  description: "Start a project with Monolith — design, build and surfaces under one roof.",
-};
+export const metadata: Metadata = pageMeta("/contact");
 
 export default function ContactPage() {
   return (

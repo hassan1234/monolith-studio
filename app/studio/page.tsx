@@ -1,12 +1,9 @@
+import { pageMeta } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { allFaqs } from "@/lib/faqs";
 
-export const metadata: Metadata = {
-  title: "Studio — Monolith",
-  description:
-    "The Monolith studio — one team for design, build and surfaces, with a single point of contact from first sketch to final finish. Why work with us, and answers to the questions we hear most.",
-};
+export const metadata: Metadata = pageMeta("/studio");
 
 const reasons = [
   {

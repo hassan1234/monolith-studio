@@ -1,11 +1,9 @@
+import { pageMeta } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BUSINESS, ADDRESS_ONE_LINE, ENTITY_LINE } from "@/lib/business";
 
-export const metadata: Metadata = {
-  title: "Privacy Policy — Monolith",
-  description: "How Monolith collects, uses and protects the information you share with us.",
-};
+export const metadata: Metadata = pageMeta("/privacy");
 
 export default function PrivacyPage() {
   return (

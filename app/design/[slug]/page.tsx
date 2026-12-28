@@ -1,3 +1,4 @@
+import { pageMeta } from "@/lib/seo";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import ServiceDetail from "@/components/ServiceDetail";
@@ -12,7 +13,7 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
   const s = getService("design", params.slug);
   if (!s) return {};
-  return { title: `${s.title} — Monolith`, description: s.lead };
+  return pageMeta(`/design/${s.slug}`);
 }
 
 export default function Page({ params }: { params: { slug: string } }) {

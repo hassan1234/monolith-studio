@@ -1,3 +1,4 @@
+import { SITE_URL, DC_GEO } from "@/lib/seo";
 import type { Metadata } from "next";
 import "./globals.css";
 import SiteNav from "@/components/SiteNav";
@@ -6,13 +7,18 @@ import ChatWidget from "@/components/ChatWidget";
 import BusinessSchema from "@/components/BusinessSchema";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.monolithstudio.co"),
-  /* Title and description carry the brand line and the words people search:
-     the location and the services. The previous pair had neither. */
-  title: "Monolith — Design, Build & Surfaces | Washington DC",
-  description:
-    "Design, build and surfaces studio in Washington DC. Kitchen, bathroom and basement remodels, custom millwork, and hand-applied microcement, limewash and plaster.",
-  alternates: { canonical: "/" },
+  metadataBase: new URL(SITE_URL),
+  /* Fallback title only (404 page). Every real page sets its own title,
+     description, canonical and share tags through pageMeta in lib/seo.ts.
+     Never add a canonical here: pages inherit it, and Google then treats
+     them all as copies of that one URL. */
+  title: "Monolith | Design, Build & Surfaces in Washington, DC",
+  other: {
+    "geo.region": "US-DC",
+    "geo.placename": "Washington, DC",
+    "geo.position": `${DC_GEO.lat};${DC_GEO.lng}`,
+    ICBM: `${DC_GEO.lat}, ${DC_GEO.lng}`,
+  },
 };
 
 export default function RootLayout({

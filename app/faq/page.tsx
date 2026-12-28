@@ -1,13 +1,9 @@
+import { pageMeta } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { faqGroups, allFaqs } from "@/lib/faqs";
 
-export const metadata: Metadata = {
-  title: "FAQ — Monolith",
-  description:
-    "Answers to the questions we hear most about working with Monolith — scope, cost, timelines, how a project runs, and our hand-applied surface finishes.",
-  alternates: { canonical: "/faq" },
-};
+export const metadata: Metadata = pageMeta("/faq");
 
 // FAQPage structured data so the answers are eligible for Google rich results.
 const faqJsonLd = {

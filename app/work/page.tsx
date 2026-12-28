@@ -1,11 +1,9 @@
+import { pageMeta } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import WorkGrid from "@/components/WorkGrid";
 
-export const metadata: Metadata = {
-  title: "Spaces — Monolith",
-  description: "The kinds of spaces Monolith designs, builds and finishes in Washington, DC — kitchens, bathrooms, basements and whole homes.",
-};
+export const metadata: Metadata = pageMeta("/work");
 
 export default function WorkPage() {
   return (

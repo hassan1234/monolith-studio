@@ -1,3 +1,6 @@
+import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
+import { altFor } from "@/lib/alts";
 import Link from "next/link";
 import Image from "next/image";
 
@@ -18,6 +21,8 @@ const philosophy = [
   { h: "Uncompromising Craftsmanship", p: "From structural beams to hand-applied surface finishes, we demand perfection in every detail, seen and unseen." },
   { h: "Tailored Textures & Styles", p: "No cookie-cutter spaces. We shape environments that reflect exactly how you live and who you are." },
 ];
+
+export const metadata: Metadata = pageMeta("/");
 
 export default function Home() {
   return (
@@ -75,8 +80,8 @@ export default function Home() {
 
       {/* About Us */}
       <section className="capabilities about">
-        <div className="about__bg" aria-hidden="true">
-          <Image src="/images/about-scene.jpg" alt="" fill sizes="100vw" priority={false} />
+        <div className="about__bg">
+          <Image src="/images/about-scene.jpg" alt="Living room corner with a dark plaster wall, a rust boucle chair, a walnut side table and linen curtains" fill sizes="100vw" priority={false} />
         </div>
         <span className="about__scrim" aria-hidden="true" />
         <div className="wrap">
@@ -118,7 +123,7 @@ export default function Home() {
         <div className="cards">
           {cards.map((c) => (
             <Link key={c.href} href={c.href} className="card">
-              <Image src={c.img} alt={c.name} fill sizes="(max-width: 860px) 100vw, 33vw" />
+              <Image src={c.img} alt={altFor(c.img, c.name)} fill sizes="(max-width: 860px) 100vw, 33vw" />
               <span className="card__overlay" />
               <span className="card__body">
                 <span className="card__name">{c.name}</span>

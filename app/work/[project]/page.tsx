@@ -1,3 +1,5 @@
+import { pageMeta } from "@/lib/seo";
+import { altFor } from "@/lib/alts";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
@@ -13,7 +15,7 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: { params: { project: string } }): Metadata {
   const p = getProject(params.project);
   if (!p) return {};
-  return { title: `${p.title} — Monolith Spaces`, description: p.summary };
+  return pageMeta(`/work/${p.slug}`);
 }
 
 export default function ProjectPage({ params }: { params: { project: string } }) {
@@ -37,7 +39,7 @@ export default function ProjectPage({ params }: { params: { project: string } })
 
       <div className="wrap">
         <div className="svc-feature">
-          <Image src={p.hero} alt={p.title} width={1600} height={900} priority />
+          <Image src={p.hero} alt={altFor(p.hero, p.title)} width={1600} height={900} priority />
         </div>
       </div>
 
@@ -65,7 +67,7 @@ export default function ProjectPage({ params }: { params: { project: string } })
           <div className={`gallery__grid gallery__grid--${p.gallery.length >= 3 ? "3" : "2"}`}>
             {p.gallery.map((src, i) => (
               <div className="gallery__item" key={i}>
-                <Image src={src} alt={`${p.title} — ${i + 1}`} width={1000} height={750} />
+                <Image src={src} alt={altFor(src, p.title)} width={1000} height={750} />
               </div>
             ))}
           </div>

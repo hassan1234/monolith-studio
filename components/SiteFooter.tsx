@@ -38,6 +38,7 @@ export default function SiteFooter() {
           <div>
             <p className="footer__col-label">Contact</p>
             <div className="footer__contact">
+              <p>{BUSINESS.brand}</p>
               <a href={`tel:${BUSINESS.phoneHref}`}>{BUSINESS.phone}</a>
               <a href={`mailto:${BUSINESS.email}`}>{BUSINESS.email}</a>
               <p>Serving Washington, DC</p>

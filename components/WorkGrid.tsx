@@ -1,5 +1,6 @@
 "use client";
 
+import { altFor } from "@/lib/alts";
 import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
@@ -30,7 +31,7 @@ export default function WorkGrid() {
         {shown.map((p) => (
           <Link key={p.slug} href={`/work/${p.slug}`} className="work__card">
             <span className="work__media">
-              <Image src={p.hero} alt={p.title} fill sizes="(max-width: 860px) 100vw, 50vw" />
+              <Image src={p.hero} alt={altFor(p.hero, p.title)} fill sizes="(max-width: 860px) 100vw, 50vw" />
             </span>
             <span className="work__meta">
               <span className="work__title">{p.title}</span>

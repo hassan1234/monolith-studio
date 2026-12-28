@@ -1,3 +1,4 @@
+import { altFor } from "@/lib/alts";
 import Link from "next/link";
 import Image from "next/image";
 import PaletteExplorer from "@/components/PaletteExplorer";
@@ -29,7 +30,7 @@ export default function ServiceDetail({
 
       <div className="wrap">
         <div className="svc-feature">
-          <Image src={service.images[0]} alt={service.title} width={1600} height={900} priority />
+          <Image src={service.images[0]} alt={altFor(service.images[0], service.title)} width={1600} height={900} priority />
         </div>
       </div>
 
@@ -97,7 +98,7 @@ export default function ServiceDetail({
 
       <div className="wrap">
         <div className="svc-feature svc-feature--wide">
-          <Image src={service.images[1]} alt={service.title} width={1600} height={900} />
+          <Image src={service.images[1]} alt={altFor(service.images[1], service.title)} width={1600} height={900} />
         </div>
       </div>
 

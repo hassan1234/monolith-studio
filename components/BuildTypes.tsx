@@ -1,5 +1,6 @@
 "use client";
 
+import { altFor } from "@/lib/alts";
 import { useState } from "react";
 import PhotoCarousel from "@/components/PhotoCarousel";
 
@@ -36,7 +37,7 @@ export default function BuildTypes({ types }: { types: BuildType[] }) {
         label={`${t.name} photos`}
         images={t.images.map((img, i) =>
           typeof img === "string"
-            ? { src: img, alt: `${t.name} — photo ${i + 1}` }
+            ? { src: img, alt: altFor(img, `${t.name} — photo ${i + 1}`) }
             : img,
         )}
       />

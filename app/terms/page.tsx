@@ -1,11 +1,9 @@
+import { pageMeta } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BUSINESS, ADDRESS_ONE_LINE, ENTITY_LINE } from "@/lib/business";
 
-export const metadata: Metadata = {
-  title: "Terms of Service — Monolith",
-  description: "The terms that apply to using the Monolith website and inquiring about our services.",
-};
+export const metadata: Metadata = pageMeta("/terms");
 
 export default function TermsPage() {
   return (

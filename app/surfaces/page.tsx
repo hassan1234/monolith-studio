@@ -1,14 +1,11 @@
+import { pageMeta } from "@/lib/seo";
 import type { Metadata } from "next";
 import Image from "next/image";
 import BuildTypes, { type BuildType } from "@/components/BuildTypes";
 import { servicesByDiscipline } from "@/lib/services";
 import Link from "next/link";
 
-export const metadata: Metadata = {
-  title: "Surfaces — Monolith",
-  description:
-    "Hand-applied mineral finishes at Monolith — microcement, limewash, vanishing plaster, tadelakt, lime plaster and pigmented finishes, with our surfaces journey.",
-};
+export const metadata: Metadata = pageMeta("/surfaces");
 
 const finishes: BuildType[] = [
   {
@@ -74,8 +71,8 @@ export default function SurfacesPage() {
   return (
     <main>
       <header className="page-hero">
-        <div className="page-hero__img" aria-hidden="true">
-          <Image src="/images/surfaces-hero.jpg" alt="" fill priority sizes="100vw" />
+        <div className="page-hero__img">
+          <Image src="/images/surfaces-hero.jpg" alt="Living room with hand-applied mineral plaster walls, a cream sectional and a travertine coffee table" fill priority sizes="100vw" />
         </div>
         <span className="page-hero__scrim" aria-hidden="true" />
         <div className="page-hero__inner">

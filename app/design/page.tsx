@@ -1,14 +1,11 @@
+import { pageMeta } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import StyleGrid, { type StyleItem } from "@/components/StyleGrid";
 import { servicesByDiscipline } from "@/lib/services";
 
-export const metadata: Metadata = {
-  title: "Design — Monolith",
-  description:
-    "Interior design at Monolith — explore our styles (modern classic, organic modern and warm contemporary) and see our design journey from space planning to 3D renderings.",
-};
+export const metadata: Metadata = pageMeta("/design");
 
 const styleItems: StyleItem[] = [
   { src: "/images/style-classic-living-olive-tree-wide.jpg", style: "Modern Classic", alt: "Modern classic living room with panelled walls, a tall olive tree in a stone pot, a curved ivory boucle sofa, olive velvet lounge chairs and a honed black marble coffee table" },
@@ -47,8 +44,8 @@ export default function DesignPage() {
   return (
     <main>
       <header className="page-hero">
-        <div className="page-hero__img" aria-hidden="true">
-          <Image src="/images/design-hero.jpg" alt="" fill priority sizes="100vw" />
+        <div className="page-hero__img">
+          <Image src="/images/design-hero.jpg" alt="Interior design of a double-height living room with walnut panelling, a burgundy marble fireplace and a curved rust sofa" fill priority sizes="100vw" />
         </div>
         <span className="page-hero__scrim" aria-hidden="true" />
         <div className="page-hero__inner">

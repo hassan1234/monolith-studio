@@ -34,7 +34,7 @@ export const BUSINESS = {
    *
    * Display form; use `phoneHref` for tel: links.
    */
-  phone: "571‑506‑6126",
+  phone: "571-506-6126",
   phoneHref: "+15715066126",
 } as const;
 

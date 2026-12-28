@@ -1,10 +1,8 @@
+import { pageMeta } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata: Metadata = {
-  title: "Design & Build in Washington, DC — Monolith",
-  description: "Monolith is a Washington, DC design-build studio — interior design, remodels and specialty surfaces, delivered by one team across the District.",
-};
+export const metadata: Metadata = pageMeta("/areas/washington-dc");
 
 const areas = [
   "Georgetown", "Logan Circle", "Capitol Hill", "Columbia Heights",
