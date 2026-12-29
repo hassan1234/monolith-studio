@@ -36,8 +36,8 @@ export default function StartProjectPage() {
               <a href={`tel:${BUSINESS.phoneHref}`}>{BUSINESS.phone}</a>
             </div>
             <div className="contact__block">
-              <span className="eyebrow">Studio</span>
-              <p>Washington, DC</p>
+              <span className="eyebrow">Service area</span>
+              <p>The DMV: DC, Maryland and Virginia</p>
             </div>
             <div className="contact__block">
               <span className="eyebrow">Mailing address</span>

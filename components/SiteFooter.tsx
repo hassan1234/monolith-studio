@@ -41,7 +41,7 @@ export default function SiteFooter() {
               <p className="footer__tagline">Design · Build · Surfaces</p>
               <a href={`tel:${BUSINESS.phoneHref}`}>{BUSINESS.phone}</a>
               <a href={`mailto:${BUSINESS.email}`}>{BUSINESS.email}</a>
-              <p>Serving Washington, DC</p>
+              <p>Serving Washington, DC, Maryland &amp; Virginia</p>
             </div>
           </div>
         </div>

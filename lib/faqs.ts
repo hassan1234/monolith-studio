@@ -24,7 +24,7 @@ export const faqGroups: FaqGroup[] = [
       },
       {
         q: "What areas do you work in?",
-        a: "We are based in Washington, DC and work across the city and the surrounding area. If you are not sure whether your address is a fit, get in touch and ask.",
+        a: "We serve the whole DMV: Washington, DC, Maryland and Virginia. If you are not sure whether your address is a fit, get in touch and ask.",
       },
     ],
   },
