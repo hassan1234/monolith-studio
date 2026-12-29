@@ -19,7 +19,6 @@ export default function SiteFooter() {
       <div className="wrap">
         <div className="footer__top">
           <div>
-            <p className="footer__lead">Design, build and surfaces by one team.</p>
             <Link className="btn footer__btn" href="/contact/start-a-project">
               Start a project ↗
             </Link>
@@ -39,6 +38,7 @@ export default function SiteFooter() {
             <p className="footer__col-label">Contact</p>
             <div className="footer__contact">
               <p>{BUSINESS.brand}</p>
+              <p className="footer__tagline">Design · Build · Surfaces</p>
               <a href={`tel:${BUSINESS.phoneHref}`}>{BUSINESS.phone}</a>
               <a href={`mailto:${BUSINESS.email}`}>{BUSINESS.email}</a>
               <p>Serving Washington, DC</p>
